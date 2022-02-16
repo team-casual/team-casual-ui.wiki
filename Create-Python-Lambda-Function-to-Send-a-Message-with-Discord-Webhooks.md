@@ -1,0 +1,1 @@
+https://dev.to/josuebustos/aws-lambda-send-a-message-with-discord-webhooks-12fa
